@@ -1,0 +1,16 @@
+{
+  "name": "netlify-socks5-reverse-proxy",
+  "version": "1.0.0",
+  "description": "Reverse proxy for Netlify functions with optional SOCKS5",
+  "main": "netlify/functions/proxy.js",
+  "scripts": {
+    "start": "netlify dev"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "socks-proxy-agent": "^8.0.1"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
